@@ -1,32 +1,32 @@
 package KarsilastirmaOperator
 
-fun main(args: Array<String>) {
+fun main() {
 
-    var number1 = 14
-    var number2 = 7
-    var result : Boolean
+    val number1 = 14
+    val number2 = 7
+    var result: Boolean
 
-    // number1, number2 den küçük olmadığı için false döner
+    // false, because number1 is not less than number2
     result = number1 < number2
-    println("$number1 < $number2 : $result ")
+    println("$number1 < $number2 : $result")
 
-    // number1, number2 den büyük olduğu için true döner
+    // true, because number1 is greater than number2
     result = number1 > number2
-    println("$number1 > $number2 : $result ")
+    println("$number1 > $number2 : $result")
 
-    // number1, number2 den küçük veya eşit olmadığı için false döner
+    // false, because number1 is neither less than nor equal to number2
     result = number1 <= number2
-    println("$number1 <= $number2 : $result ")
+    println("$number1 <= $number2 : $result")
 
-    // number1, number2 den büyük olduğu için true döner.Eşit değildir.
+    // true, because number1 is greater than number2
     result = number1 >= number2
-    println("$number1 >= $number2 : $result ")
+    println("$number1 >= $number2 : $result")
 
-    // number1, number2 eşit değildir false döner.
+    // false, because the numbers are not equal
     result = number1 == number2
-    println("$number1 == $number2 : $result ")
+    println("$number1 == $number2 : $result")
 
-    // number1, number2 eşit olmadığı için true döner.
+    // true, because the numbers are not equal
     result = number1 != number2
-    println("$number1 != $number2 : $result ")
+    println("$number1 != $number2 : $result")
 }

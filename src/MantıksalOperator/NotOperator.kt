@@ -1,6 +1,6 @@
 package MantıksalOperator
 
-fun main(args: Array<String>) {
+fun main() {
 
     println(!false)
     println(!true)
