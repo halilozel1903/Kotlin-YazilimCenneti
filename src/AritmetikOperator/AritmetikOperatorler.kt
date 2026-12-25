@@ -1,30 +1,28 @@
 package AritmetikOperator
 
-fun main(args: Array<String>) {
+fun main() {
 
     val number1 = 12
     val number2 = 6
     var result: Int
 
-    // toplama işlemi
+    // addition
     result = number1 + number2
     println("$number1 + $number2 = $result")
 
-    // çıkarma işlemi
+    // subtraction
     result = number1 - number2
     println("$number1 - $number2 = $result")
 
-    // çarpma işlemi
+    // multiplication
     result = number1 * number2
     println("$number1 * $number2 = $result")
 
-    // bölme işlemi
+    // division
     result = number1 / number2
     println("$number1 / $number2 = $result")
 
-    // mod işlemi
+    // remainder
     result = number1 % number2
     println("$number1 % $number2 = $result")
-
-
 }
