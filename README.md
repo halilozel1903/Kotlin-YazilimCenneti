@@ -4,6 +4,8 @@
 
 The Kotlin operator examples used in the blog posts on __Software Heaven__ (Yazılım Cenneti). Folder and package names are in Turkish, as in the posts.
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of ./gradlew -q arithmetic">
+
 ## Examples
 
 | Topic | Source | Run |
